@@ -1,5 +1,9 @@
 # Utvecklingsdagbok!
 
+## 02-05-2019
+Jag fortsatte med mina levels istället för kycklingen. Bildhantering kommer ske hemma under nästa vecka. Jag är nu in princip klar med level 7 däremot så är jag lite osäker vad jag vill ha för pussel på den sidan. Jag bytte även ut min layout i wrappern till ett grid template för att underlätta positioneringen och göra det lättare att ha saker på sin plats. Det blev en header, main och en footer. Footern används endast på några sidor och är inte alltid relevant men bra att ha. Nästa gång fortsätter jag med mina få levels jag har kvar och sedan börjar jag med desktop samt bildhantering.
+
+
 ## 26-04-2019
 Jag fortsatte med level 2 och sedan level 3. Level 2 har nu en fin dörr som man kan klicka på handtaget för att ta sig vidare. Level 2 kommer inte ha någon riktig content utan det kommer vara som notpron.org level 2 där man skriver in url:en för level 3. Jag kommer lägga till en bild på en liten kyckling för att ha en red herring.
 
