@@ -1,5 +1,8 @@
 # Utvecklingsdagbok!
 
+## 07-05-2019
+Jag fortsatte med mina nivåer och håller nu på med nivå 9. Jag tror däremot att jag inte kommer kunna klara av att göra nivå 9 som den är i min skiss då det kommer ta mycket tid med javascripten så jag kommer troligtvis använda mig av bilder och bildredigering för den istället. Jag är klar med nivå 8 vilket använder sig av open source kod javascript då det troligtvis hade tagit för lång tid att göra på egen hand. Annars så flöt det på bra med den bildredigering jag gjort och den relativt lilla mängden html och css som behövdes idag. Imorgon fortsätter jag med nivå 9-10 och sedan blir det desktop vilket inte kommer ta så värst lång tid.
+
 ## 02-05-2019
 Jag fortsatte med mina levels istället för kycklingen. Bildhantering kommer ske hemma under nästa vecka. Jag är nu in princip klar med level 7 däremot så är jag lite osäker vad jag vill ha för pussel på den sidan. Jag bytte även ut min layout i wrappern till ett grid template för att underlätta positioneringen och göra det lättare att ha saker på sin plats. Det blev en header, main och en footer. Footern används endast på några sidor och är inte alltid relevant men bra att ha. Nästa gång fortsätter jag med mina få levels jag har kvar och sedan börjar jag med desktop samt bildhantering.
 
