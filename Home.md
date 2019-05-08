@@ -1,5 +1,8 @@
 # Utvecklingsdagbok!
 
+## 08-05-2019
+Jag fortsatte med nivå 9 men kan inte riktigt få mitt javascript att fungera, jag tror att det kan bero på fel från matrix-js funktionen. Fixade även lite på level4 där bilden visades som inte skulle visas. Nästa gång blir det göra klart 9 och sedan 10. 10 borde inte vara lika svår då jag redan har ett humm om hur jag skall göra det. Hoppas på smooth sailing efter det.
+
 ## 07-05-2019
 Jag fortsatte med mina nivåer och håller nu på med nivå 9. Jag tror däremot att jag inte kommer kunna klara av att göra nivå 9 som den är i min skiss då det kommer ta mycket tid med javascripten så jag kommer troligtvis använda mig av bilder och bildredigering för den istället. Jag är klar med nivå 8 vilket använder sig av open source kod javascript då det troligtvis hade tagit för lång tid att göra på egen hand. Annars så flöt det på bra med den bildredigering jag gjort och den relativt lilla mängden html och css som behövdes idag. Imorgon fortsätter jag med nivå 9-10 och sedan blir det desktop vilket inte kommer ta så värst lång tid.
 
