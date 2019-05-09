@@ -1,5 +1,8 @@
 # Utvecklingsdagbok!
 
+## 09-05-2019
+Jag är nu klar med level 9 för mobile och har bara level 10 kvar innan det blir desktop version. Jag använder mig utav ett grid i ett grid för att se till att de olika ledtrådarna har lite mer slumpmässig position inom gridet vilket gör att de blir svårare att avläsa och gå vidare till slutet. Det ena grid:et är inte helt perfekt då det ibland händer att de får samma grid position vilket får dem att bete sig lite konstigt. Jag är just nu osäker på om jag vill att de ska fortsätta bete sig skumt för att göra det svårare att avläsa ledtråden eller om jag vill göra den "ren" för att göra den finare. Det får jag bestämma senare. Level 10 har nu en html-sida och kommer vara fokuset innan jag börjar med desktop versionen som troligtvis inte kommer vara så svårt då jag försökt göra allt användbart för både mobile och desktop genom att ändra lite lätt i css.
+
 ## 08-05-2019
 Jag fortsatte med nivå 9 men kan inte riktigt få mitt javascript att fungera, jag tror att det kan bero på fel från matrix-js funktionen. Fixade även lite på level4 där bilden visades som inte skulle visas. Nästa gång blir det göra klart 9 och sedan 10. 10 borde inte vara lika svår då jag redan har ett humm om hur jag skall göra det. Hoppas på smooth sailing efter det.
 
