@@ -3,6 +3,9 @@
 ## 16-05-2019
 Jag gjorde nu de ändringar som jag funderat på att göra och det gjorde det i slutändan bättre i min åsikt. Jag har nu fått hjälp av david att lära min använda lösenord med hjälp av sinatra för att fixa så att jag kan validera ifall användaren får komma in på nästa level eller inte. Detta tänker jag fortsätta med imorgon på programmeringsstugan.
 
+## 11-05-2019
+Jag är nu klar med mitt javascript för level 10 och med desktop sida. Med det så är jag klar! Nivå tio är nu en fin liten timer med en element skapare som innehåller ledtrådar. Tyvärr fungerar inte detta konceptet då jag inte har tid att använda lösenord på varje sida. Men jag är överlag väldigt nöjd då det var ett kul koncept och projekt som jag önskar jag kunde göra bättre med lösenord. Jag har även fått photoshopa vilket var kul.
+
 ## 10-05-2019
 Jobbar nu för att få mitt javascript på nivå 10 att fungera, därefter är det desktop vilket jag tänker göra imorgon.
 
@@ -28,3 +31,5 @@ Jag gjorde klart mina skisser och så började jag med min mobilsida. Just nu ä
 ## 11-04-2019
 Jag fortsatte med skisserna och är nu klar. Jag vet vad det är jag skall göra på de flesta sidor, det är bara 2 och level 7 som jag är lite osäker på vad jag vill göra med. Jag har även kvar de olika sluten som är möjliga att få. Det mesta gick bra, var bara lite svårt att på idéer till vad de olika levlarna skulle ha för roligt koncept. Nästa gång blir det design på slutsidorna och börja på skrivandet
 
+## 04-04-2019
+Jag brainstormade snabbt min lilla idé om ett labyrint. Jag fick i uppgift att spela lite notpron.com för inspiration och sedan började jag skissa mina första nivåer. Det gick bra då jag visste vad jag skulle göra och hade inga större problem med xd under den lilla tiden jag använde det.
