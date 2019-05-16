@@ -1,5 +1,8 @@
 # Utvecklingsdagbok!
 
+## 16-05-2019
+Jag gjorde nu de ändringar som jag funderat på att göra och det gjorde det i slutändan bättre i min åsikt. Jag har nu fått hjälp av david att lära min använda lösenord med hjälp av sinatra för att fixa så att jag kan validera ifall användaren får komma in på nästa level eller inte. Detta tänker jag fortsätta med imorgon på programmeringsstugan.
+
 ## 11-05-2019
 Jag är nu klar med mitt javascript för level 10 och med desktop sida. Med det så är jag klar! Nivå tio är nu en fin liten timer med en element skapare som innehåller ledtrådar. Tyvärr fungerar inte detta konceptet då jag inte har tid att använda lösenord på varje sida. Men jag är överlag väldigt nöjd då det var ett kul koncept och projekt som jag önskar jag kunde göra bättre med lösenord. Jag har även fått photoshopa vilket var kul.
 
